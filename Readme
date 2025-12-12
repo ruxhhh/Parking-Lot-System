@@ -1,0 +1,85 @@
+# Parking Lot Management System
+
+A Java-based Parking Lot Management System demonstrating Object-Oriented Programming concepts such as classes, objects, inheritance, and encapsulation.
+
+This repository is intended for **viewing and demonstration purposes only**.  
+All code is protected under **All Rights Reserved**, and copying or reusing the code is strictly prohibited.
+
+---
+
+## 🚗 Project Overview
+
+The Parking Lot System allows management of:
+- Parking slots  
+- Vehicles entering and exiting  
+- Assigning spaces  
+- Calculating parking charges  
+- Tracking availability  
+
+The project is modular and built using clean OOP structure.
+
+---
+
+## 🧩 Features
+
+- Object-oriented class design  
+- Parking slot allocation  
+- Vehicle entry and exit tracking  
+- Charge calculation (if implemented)  
+- Easy-to-understand code structure  
+
+---
+
+## 📂 Folder Structure (Example)
+
+Parking-Lot-System/
+│
+├── Vehicle.java
+├── ParkingSlot.java
+├── ParkingLot.java
+├── Main.java
+└── (your other files)
+
+yaml
+Copy code
+
+---
+
+## ⚠ Usage Restrictions
+
+This project is protected under **All Rights Reserved**.
+
+You are **not allowed** to:
+- Copy the source code  
+- Download or reuse the project  
+- Modify or republish the code  
+- Use it for academic submissions or commercial work  
+
+You may **view the project on GitHub** for understanding only.
+
+---
+
+## 👤 Author
+
+**Ruchee**
+
+---
+
+## 📜 License
+
+This project is licensed under **All Rights Reserved**.  
+See the LICENSE file for full terms.
+🎉 YOUR REPOSITORY WILL NOW LOOK PROFESSIONAL
+It will contain:
+
+✔ README.md
+✔ LICENSE
+✔ src code files
+✔ Protected, clean, and perfect for a portfolio or assignment
+
+
+
+
+
+
+
